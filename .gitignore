@@ -1,0 +1,34 @@
+*.iml
+.gradle
+.kotlin
+/local.properties
+local.properties
+.env
+
+# IDE & Editor files
+.idea/
+*.iws
+*.ipr
+out/
+
+# Build & Native
+/build
+build/
+app/build/
+app/release/
+/captures
+.externalNativeBuild
+.cxx
+.DS_Store
+*.apk
+*.aab
+dump*.txt
+
+# Keystores & Secrets
+*.jks
+*.keystore
+ambient-zero-key.jks
+debug.keystore
+
+# Export directories
+ApkVersions/
